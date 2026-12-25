@@ -1,1 +1,285 @@
-init
+{
+  "metadata": {
+    "asOfDate": "2026-12-24",
+    "updatedAt": "2026-12-24T22:30:00Z",
+    "dataStatus": "snapshot",
+    "sources": "FRED (DGS10 / DGS2 / MORTGAGE30US) / Freddie Mac / MND / MBA / Urban Institute",
+    "fredSeriesDates": {
+      "DGS10": "2026-12-24",
+      "DGS2": "2026-12-24",
+      "MORTGAGE30US": "2026-12-24"
+    }
+  },
+  "kpis": {
+    "mortgage30y": {
+      "value": 7.21,
+      "weeklyChangeBps": 6,
+      "yoyChangeBps": 103,
+      "asOfDate": "2026-12-24"
+    },
+    "ust10y": {
+      "value": 5.027,
+      "dailyChangeBps": 1.2,
+      "ust2y": 4.853,
+      "asOfDate": "2026-12-24"
+    },
+    "mortgageTreasurySpread": {
+      "valueBps": 218,
+      "historicalAvgBps": 170
+    },
+    "agencyCcSpread": {
+      "valueBps": 125,
+      "note": "利率波动率 (MOVE) 推升期权成本"
+    },
+    "delinquency": {
+      "value": 4.42,
+      "qoqChangeBps": 5,
+      "yoyChangeBps": 43,
+      "quarterLabel": "MBA Q3 26"
+    }
+  },
+  "ratesHistory": {
+    "labels": [
+      "26-01",
+      "26-02",
+      "26-03",
+      "26-04",
+      "26-05",
+      "26-06",
+      "26-07",
+      "26-08",
+      "26-09",
+      "26-10",
+      "26-11",
+      "26-12"
+    ],
+    "dates": [
+      "2026-01-29",
+      "2026-02-26",
+      "2026-03-26",
+      "2026-04-30",
+      "2026-05-28",
+      "2026-06-25",
+      "2026-07-30",
+      "2026-08-27",
+      "2026-09-24",
+      "2026-10-29",
+      "2026-11-26",
+      "2026-12-24"
+    ],
+    "mortgage30Y": [6.18, 6.26, 6.38, 6.52, 6.65, 6.79, 6.88, 6.96, 7.05, 7.12, 7.15, 7.21],
+    "ust10Y": [4.25, 4.31, 4.4, 4.52, 4.61, 4.72, 4.78, 4.84, 4.91, 4.96, 4.99, 5.03],
+    "spreadBps": [193, 195, 198, 200, 204, 207, 210, 212, 214, 216, 216, 218]
+  },
+  "yieldCurveAndProducts": {
+    "asOfDate": "2026-12-24",
+    "items": [
+      { "label": "2Y UST", "value": 4.853, "category": "ust", "series": "DGS2" },
+      { "label": "5Y UST", "value": 4.861, "category": "ust", "series": "DGS5" },
+      { "label": "7Y UST", "value": 4.93, "category": "ust", "series": "DGS7" },
+      { "label": "10Y UST", "value": 5.027, "category": "ust_highlight", "series": "DGS10" },
+      { "label": "30Y UST", "value": 5.434, "category": "ust", "series": "DGS30" },
+      { "label": "7/6 ARM", "value": 6.75, "category": "arm", "spreadVs30y": -0.46 },
+      { "label": "15Y Fix", "value": 6.93, "category": "fixed15", "series": "MORTGAGE15US" },
+      { "label": "30Y FHA", "value": 7.0, "category": "govt", "spreadVs30y": -0.21 },
+      { "label": "30Y VA", "value": 7.01, "category": "govt", "spreadVs30y": -0.2 },
+      { "label": "30Y PMMS", "value": 7.21, "category": "mortgage30", "series": "MORTGAGE30US" },
+      { "label": "30Y Jumbo", "value": 7.52, "category": "jumbo", "spreadVs30y": 0.31 }
+    ]
+  },
+  "tbaCoupons": [
+    {
+      "coupon": "2.5%",
+      "cVal": 2.5,
+      "priceStr": "78-14",
+      "priceDec": 78.4375,
+      "chg": "-0-05",
+      "oas": 24,
+      "dur": 7.45,
+      "conv": 0.52,
+      "cpr": 3.8,
+      "liveQuote": false,
+      "tag": "深度折价 / 强锁定效应",
+      "tagColor": "sky",
+      "desc": "极度深度折价票息，借款人平均利率远低于当前市场水平。主动再融资意愿基本归零，提前还款完全由自然搬迁驱动，呈现类似长久期国债的正凸性特征，对利率上行敏感但无提前还款截断风险。"
+    },
+    {
+      "coupon": "3.5%",
+      "cVal": 3.5,
+      "priceStr": "84-26",
+      "priceDec": 84.8125,
+      "chg": "-0-04",
+      "oas": 28,
+      "dur": 7.1,
+      "conv": 0.38,
+      "cpr": 4.4,
+      "liveQuote": false,
+      "tag": "深度折价 / 正凸性",
+      "tagColor": "sky",
+      "desc": "存量规模最大的低票息池之一。在高房贷利率环境下具有极强的“锁定效应 (Lock-in Effect)”，WALA 较高且现金流高度可预测，适合作为长久期防卫性配置。"
+    },
+    {
+      "coupon": "4.5%",
+      "cVal": 4.5,
+      "priceStr": "91-06",
+      "priceDec": 91.1875,
+      "chg": "-0-03",
+      "oas": 34,
+      "dur": 6.55,
+      "conv": 0.12,
+      "cpr": 5.2,
+      "liveQuote": false,
+      "tag": "中度折价 / 凸性中性",
+      "tagColor": "emerald",
+      "desc": "处于折价区间，目前仍远离再融资触发线。若 30Y 房贷利率回落至 5.5% 以下才会开始出现明显的提前还款加速，当前风险收益比均衡。"
+    },
+    {
+      "coupon": "5.0%",
+      "cVal": 5.0,
+      "priceStr": "94-04",
+      "priceDec": 94.125,
+      "chg": "-0-03",
+      "oas": 38,
+      "dur": 6.12,
+      "conv": -0.18,
+      "cpr": 6.1,
+      "liveQuote": false,
+      "tag": "温和折价 / 轻微负凸",
+      "tagColor": "emerald",
+      "desc": "接近 Belly 区间，随着利率波动率维持高位，其内嵌看涨期权价值开始显现，凸性转负但幅度温和，是机构配置兼顾利差与防卫的常用档位。"
+    },
+    {
+      "coupon": "5.5%",
+      "cVal": 5.5,
+      "priceStr": "96-28",
+      "priceDec": 96.875,
+      "chg": "-0-02",
+      "oas": 42,
+      "dur": 5.48,
+      "conv": -0.68,
+      "cpr": 7.2,
+      "liveQuote": true,
+      "tag": "真实报价 / 核心交易档",
+      "tagColor": "amber",
+      "desc": "温和折价且流动性极佳的主力交易档位。若美联储开启降息周期推动房贷利率下行，该档将面临明显的久期缩短（负凸性），但当前折价提供了一定的资本利得缓冲。"
+    },
+    {
+      "coupon": "6.0%",
+      "cVal": 6.0,
+      "priceStr": "99-05",
+      "priceDec": 99.15625,
+      "chg": "-0-01",
+      "oas": 48,
+      "dur": 4.65,
+      "conv": -1.35,
+      "cpr": 8.5,
+      "liveQuote": true,
+      "tag": "真实报价 / 近面值基准",
+      "tagColor": "amber",
+      "desc": "最接近面值 (Par) 的当期票息主力档位，OAS 吸引力突出。处于 S-Curve 加速前夜，对利率下行高度敏感，需密切监控 MOVE 指数与负凸性对冲成本。"
+    },
+    {
+      "coupon": "6.5%",
+      "cVal": 6.5,
+      "priceStr": "100-31",
+      "priceDec": 100.96875,
+      "chg": "-0-01",
+      "oas": 55,
+      "dur": 3.62,
+      "conv": -2.15,
+      "cpr": 12.8,
+      "liveQuote": true,
+      "tag": "真实报价 / 溢价强负凸",
+      "tagColor": "rose",
+      "desc": "溢价交易的高票息档位，WAC 接近或高于当前市场利率。具备极强的负凸性 (-2.15)：利率下行时价格上涨受提前还款封顶（100 面值回归风险），利率上行时久期迅速拉长。"
+    },
+    {
+      "coupon": "7.0%",
+      "cVal": 7.0,
+      "priceStr": "102-12",
+      "priceDec": 102.375,
+      "chg": "0-00",
+      "oas": 62,
+      "dur": 2.85,
+      "conv": -2.65,
+      "cpr": 18.4,
+      "liveQuote": false,
+      "tag": "高溢价 / 极高再融资风险",
+      "tagColor": "rose",
+      "desc": "深度处于再融资敏感区，借款人一旦遇到利率小幅回调即会迅速再融资。虽然票息收益高，但溢价摊销与负凸性风险极大，通常需要挑选特定低余额 (Low Loan Balance) 资产池进行防卫。"
+    }
+  ],
+  "agencyOutstanding": {
+    "totalTrillions": 9.42,
+    "labels": ["2022", "2023", "2024", "2025", "2026 Q4"],
+    "fnma": [3.62, 3.64, 3.65, 3.66, 3.67],
+    "fhlmc": [2.95, 2.98, 3.01, 3.03, 3.05],
+    "gnma": [2.21, 2.34, 2.48, 2.59, 2.7]
+  },
+  "plsIssuance": {
+    "sharePct": 12.2,
+    "shareNote": "2008年来新高",
+    "monthlyPeakBillions": 20.8,
+    "monthlyPeakNote": "Non-QM/Jumbo",
+    "firstLienYoYPct": 44,
+    "labels": ["2021", "2022", "2023", "2024", "2025", "2026"],
+    "values": [4.8, 5.4, 6.2, 7.9, 9.8, 12.2]
+  },
+  "creditAndMacro": {
+    "benchmarkLabel": "MBA Q3 2026 NDS & Freddie Mac",
+    "totalDelinquency": 4.42,
+    "totalDelinquencyQoQBps": 5,
+    "totalDelinquencyYoYBps": 43,
+    "fhaForeclosure": 1.89,
+    "fhaForeclosureNote": "创 2017 年 Q1 以来最高水平 (高风险预警)",
+    "vaForeclosure": 1.06,
+    "vaForeclosureNote": "创 2016 年 Q4 以来最高水平 (中度预警)",
+    "foreclosureStarts": 0.21,
+    "freddie60Plus": 0.58,
+    "unemploymentRate": 4.1,
+    "unemploymentDate": "2026-10",
+    "fhfaHpiYoY": 1.9
+  },
+  "simulatorSecurities": {
+    "3.5": {
+      "name": "UMBS 30Y 3.5%",
+      "shortLabel": "UMBS 3.5%",
+      "subtitle": "深折价 | 正凸性",
+      "basePrice": 84.8125,
+      "dur": 7.1,
+      "conv": 0.38,
+      "baseCpr": 4.4,
+      "wac": 4.15
+    },
+    "5.5": {
+      "name": "UMBS 30Y 5.5%",
+      "shortLabel": "UMBS 5.5%",
+      "subtitle": "温和折价 | 均衡",
+      "basePrice": 96.875,
+      "dur": 5.48,
+      "conv": -0.68,
+      "baseCpr": 7.2,
+      "wac": 6.25
+    },
+    "6.0": {
+      "name": "UMBS 30Y 6.0%",
+      "shortLabel": "UMBS 6.0%",
+      "subtitle": "近面值 | 基准档",
+      "basePrice": 99.15625,
+      "dur": 4.65,
+      "conv": -1.35,
+      "baseCpr": 8.5,
+      "wac": 6.75
+    },
+    "6.5": {
+      "name": "UMBS 30Y 6.5%",
+      "shortLabel": "UMBS 6.5%",
+      "subtitle": "溢价 | 强负凸性",
+      "basePrice": 100.96875,
+      "dur": 3.62,
+      "conv": -2.15,
+      "baseCpr": 12.8,
+      "wac": 7.25
+    }
+  }
+}
