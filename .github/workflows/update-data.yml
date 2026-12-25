@@ -1,0 +1,39 @@
+name: Update RMBS Market Data
+
+on:
+  schedule:
+    # Mon-Fri at 22:30 UTC (17:30 EST / 18:30 EDT, after US bond market close & FRED H.15 update)
+    - cron: '30 22 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-market-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch latest FRED market data
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python scripts/fetch_data.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/market_data.json
+          if git diff --staged --quiet; then
+            echo "No changes in data/market_data.json; skipping commit."
+          else
+            git commit -m "chore(data): update FRED RMBS market data ($(date -u +%Y-%m-%d))"
+            git push
+          fi
