@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "asOfDate": "2026-12-24",
-    "updatedAt": "2026-12-29T04:21:51Z",
+    "asOfDate": "2026-12-28",
+    "updatedAt": "2026-12-30T02:56:12Z",
     "dataStatus": "live-fred",
     "sources": "FRED (DGS10 / DGS2 / MORTGAGE30US) / Freddie Mac / MBA / Urban Institute",
     "fredSeriesDates": {
-      "DGS10": "2026-12-24",
-      "DGS2": "2026-12-24",
+      "DGS10": "2026-12-28",
+      "DGS2": "2026-12-28",
       "MORTGAGE30US": "2026-12-24"
     }
   },
@@ -19,9 +19,9 @@
     },
     "ust10y": {
       "value": 5.04,
-      "dailyChangeBps": 1.0,
+      "dailyChangeBps": 0.0,
       "ust2y": 4.85,
-      "asOfDate": "2026-12-24"
+      "asOfDate": "2026-12-28"
     },
     "mortgageTreasurySpread": {
       "valueBps": 217,
@@ -316,7 +316,7 @@
     ]
   },
   "yieldCurveAndProducts": {
-    "asOfDate": "2026-12-24",
+    "asOfDate": "2026-12-28",
     "items": [
       {
         "label": "2Y UST",
@@ -326,13 +326,13 @@
       },
       {
         "label": "5Y UST",
-        "value": 4.86,
+        "value": 4.87,
         "category": "ust",
         "series": "DGS5"
       },
       {
         "label": "7Y UST",
-        "value": 4.93,
+        "value": 4.94,
         "category": "ust",
         "series": "DGS7"
       },
@@ -344,7 +344,7 @@
       },
       {
         "label": "30Y UST",
-        "value": 5.43,
+        "value": 5.44,
         "category": "ust",
         "series": "DGS30"
       },
