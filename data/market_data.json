@@ -1,30 +1,30 @@
 {
   "metadata": {
-    "asOfDate": "2026-12-29",
-    "updatedAt": "2026-12-31T02:57:27Z",
+    "asOfDate": "2026-12-31",
+    "updatedAt": "2027-01-01T03:03:49Z",
     "dataStatus": "live-fred",
     "sources": "FRED (DGS10 / DGS2 / MORTGAGE30US) / Freddie Mac / MBA / Urban Institute",
     "fredSeriesDates": {
-      "DGS10": "2026-12-29",
-      "DGS2": "2026-12-29",
-      "MORTGAGE30US": "2026-12-24"
+      "DGS10": "2026-12-30",
+      "DGS2": "2026-12-30",
+      "MORTGAGE30US": "2026-12-31"
     }
   },
   "kpis": {
     "mortgage30y": {
-      "value": 7.21,
-      "weeklyChangeBps": 6,
-      "yoyChangeBps": 103,
-      "asOfDate": "2026-12-24"
+      "value": 7.25,
+      "weeklyChangeBps": 4,
+      "yoyChangeBps": 110,
+      "asOfDate": "2026-12-31"
     },
     "ust10y": {
-      "value": 5.07,
-      "dailyChangeBps": 3.0,
-      "ust2y": 4.85,
-      "asOfDate": "2026-12-29"
+      "value": 5.06,
+      "dailyChangeBps": -1.0,
+      "ust2y": 4.83,
+      "asOfDate": "2026-12-30"
     },
     "mortgageTreasurySpread": {
-      "valueBps": 214,
+      "valueBps": 219,
       "historicalAvgBps": 170
     },
     "agencyCcSpread": {
@@ -40,7 +40,6 @@
   },
   "ratesHistory": {
     "labels": [
-      "25-12-24",
       "25-12-31",
       "26-01-08",
       "26-01-15",
@@ -92,10 +91,10 @@
       "26-12-03",
       "26-12-10",
       "26-12-17",
-      "26-12-24"
+      "26-12-24",
+      "26-12-31"
     ],
     "dates": [
-      "2025-12-24",
       "2025-12-31",
       "2026-01-08",
       "2026-01-15",
@@ -147,10 +146,10 @@
       "2026-12-03",
       "2026-12-10",
       "2026-12-17",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-31"
     ],
     "mortgage30Y": [
-      6.18,
       6.15,
       6.16,
       6.06,
@@ -202,10 +201,10 @@
       7.21,
       7.23,
       7.15,
-      7.21
+      7.21,
+      7.25
     ],
     "ust10Y": [
-      4.15,
       4.18,
       4.19,
       4.17,
@@ -257,10 +256,10 @@
       5.08,
       4.93,
       4.99,
-      5.04
+      5.04,
+      5.06
     ],
     "spreadBps": [
-      203,
       197,
       197,
       189,
@@ -312,75 +311,76 @@
       213,
       230,
       216,
-      217
+      217,
+      219
     ]
   },
   "yieldCurveAndProducts": {
-    "asOfDate": "2026-12-29",
+    "asOfDate": "2026-12-31",
     "items": [
       {
         "label": "2Y UST",
-        "value": 4.85,
+        "value": 4.83,
         "category": "ust",
         "series": "DGS2"
       },
       {
         "label": "5Y UST",
-        "value": 4.89,
+        "value": 4.87,
         "category": "ust",
         "series": "DGS5"
       },
       {
         "label": "7Y UST",
-        "value": 4.97,
+        "value": 4.95,
         "category": "ust",
         "series": "DGS7"
       },
       {
         "label": "10Y UST",
-        "value": 5.07,
+        "value": 5.06,
         "category": "ust_highlight",
         "series": "DGS10"
       },
       {
         "label": "30Y UST",
-        "value": 5.46,
+        "value": 5.47,
         "category": "ust",
         "series": "DGS30"
       },
       {
         "label": "7/6 ARM",
-        "value": 6.75,
+        "value": 6.79,
         "category": "arm",
         "spreadVs30y": -0.46
       },
       {
         "label": "15Y Fix",
-        "value": 6.59,
+        "value": 6.63,
         "category": "fixed15",
         "series": "MORTGAGE15US"
       },
       {
         "label": "30Y FHA",
-        "value": 7.0,
+        "value": 7.04,
         "category": "govt",
         "spreadVs30y": -0.21
       },
       {
         "label": "30Y VA",
-        "value": 7.01,
+        "value": 7.05,
         "category": "govt",
         "spreadVs30y": -0.2
       },
       {
         "label": "30Y PMMS",
-        "value": 7.21,
+        "value": 7.25,
         "category": "mortgage30",
         "series": "MORTGAGE30US"
       },
       {
         "label": "30Y Jumbo",
-        "value": 7.52,
+        "value": 7.56,
         "category": "jumbo",
         "spreadVs30y": 0.31
       }
